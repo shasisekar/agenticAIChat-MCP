@@ -1,0 +1,38 @@
+<main>
+  <div class="container">
+    <h3 class="mb-3">Demo Agentic AI </h3>
+    <div class="card">
+      <div>
+        @for (msg of this.chats(); track msg){
+        <div class="col-12 col-lg-12 col-xl-12">
+          <div class="position-relative">
+            <div class="chat-messages p-4">
+              <div class="chat-message-left pb-4">
+                <div class="flex-shrink-1 bg-light rounded py-2 px-3 ml-3">
+                  <div class="font-weight-bold mb-1">{{msg.messageSender}}</div>
+                  {{msg.chatContent}}
+                </div>
+              </div>
+            </div>
+          </div>
+       </div>
+        } @empty {<div>no message found</div>}
+        <form [formGroup]="chatForm" (ngSubmit)="onSubmit()">  
+          <div class="flex-grow-0 py-3 px-4 border-top">
+            <div class="input-group">
+              <input formControlName="chat_message" type="text" class="form-control" placeholder="Type your message">
+                 <button class="btn btn-primary" [disabled]="!chatForm.valid">Send</button>
+            </div>
+            
+          </div>
+        </form>
+        <div><button (click)="startChat()">Keep Memory</button>
+            <button (click)="stopChat()">Pause Memory</button>
+            <button (click)="forgetFile()">ForgetFile</button>
+            <input type="file" (change)="onFileSelected($event)">
+<button (click)="onUpload()">Upload</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>

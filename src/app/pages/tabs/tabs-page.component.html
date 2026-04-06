@@ -1,0 +1,43 @@
+<main>
+    <div class="page-container">
+  <h1 class="page-title">Demo AI </h1>
+
+  <mat-tab-group (selectedTabChange)="onTabChange($event)" >
+    
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="tab-icon"></mat-icon>
+        Info
+      </ng-template>
+      <div class="tab-content">
+       
+        <h3>User Profile Details</h3>
+        <p><strong>Username:</strong> JohnDoe_99</p>
+        <p><strong>Email:</strong> </p>
+        <button mat-raised-button color="primary">Edit Profile</button>
+      </div>
+    </mat-tab>
+
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="tab-icon"></mat-icon>
+        Chat
+      </ng-template>
+      <div class="tab-content">
+        <app-chat></app-chat>
+      </div>
+    </mat-tab>
+
+    <mat-tab>
+      <ng-template mat-tab-label>
+        <mat-icon class="tab-icon"></mat-icon>
+        MCP News
+      </ng-template>
+      <div class="tab-content">
+       <mcp-news/>
+      </div>
+    </mat-tab>
+
+  </mat-tab-group>
+</div>
+</main>

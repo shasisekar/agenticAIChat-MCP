@@ -1,0 +1,37 @@
+<main>
+  <div class="container">
+    <h3 class="mb-3">Demo Agentic AI </h3>
+    <div class="card">
+      <div> Kannada News
+        <!-- @for (msg of this.chats(); track msg){ -->
+        <div class="col-12 col-lg-12 col-xl-12">
+          <div class="position-relative">
+            <div class="chat-messages p-4">
+              <div class="chat-message-left pb-4">
+                <div class="flex-shrink-1 bg-light rounded py-2 px-3 ml-3">
+                 {{kannadaNews}}
+                </div>
+              </div>
+            </div>
+          </div>
+       </div>
+        <!-- } @empty {<div>no message found</div>} -->
+      </div>
+      <div> Tamil News
+        <!-- @for (msg of this.chats(); track msg){ -->
+        <div class="col-12 col-lg-12 col-xl-12">
+          <div class="position-relative">
+            <div class="chat-messages p-4">
+              <div class="chat-message-left pb-4">
+                <div class="flex-shrink-1 bg-light rounded py-2 px-3 ml-3">
+                 {{tamilNews}}
+                </div>
+              </div>
+            </div>
+          </div>
+       </div>
+        <!-- } @empty {<div>no message found</div>} -->
+      </div>
+      </div>
+    </div>
+  </main>

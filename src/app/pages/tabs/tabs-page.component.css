@@ -1,0 +1,34 @@
+.page-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.page-title {
+  font-family: 'Roboto', sans-serif;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.tab-content {
+  padding: 24px;
+  min-height: 200px;
+  line-height: 1.6;
+}
+
+.tab-icon {
+  margin-right: 8px;
+}
+
+/* Adjusts the alignment of the custom label */
+::ng-deep .mat-mdc-tab .mdc-tab__text-label {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.notification-list {
+  padding-left: 20px;
+}
